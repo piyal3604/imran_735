@@ -1,0 +1,93 @@
+@media(max-width:676px){
+.container{
+
+    width: 100%;
+}
+#nav .menu,#nav .sign_up{
+    display: none;
+}
+#nav .mobile_menu{
+    
+display: block;
+
+}
+#nav{
+    padding: 15px;
+}
+#hero{
+    padding: 20px;
+}
+#hero .content,#nav .image{
+    width: 100%;
+
+}
+#hero .content h2{
+    font-size: 43px;
+}
+    #hero .image{
+        margin-top: 50px;
+        text-align: center;
+    }
+#hero .dot span{
+    display: none;
+}
+
+#community .card{
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 3px 5px;
+    width: 95%;
+    margin: 10px;
+}
+/*-----------page4 unseen-----*/
+
+ #unseen .row .image{
+        
+      
+        width: 100%;margin-bottom: -1cm;
+      
+    }
+    #unseen .row .content{
+        width: 100%;
+    }
+    #unseen img{
+        height: 350px;
+    }
+
+
+
+    /*----------------page6 design---------------*/
+#design .container{
+    
+        margin-top: 1cm;
+        padding: 15px;
+     }
+#design .content{
+width: 100%;
+
+}
+/*--------------page7 smith-----------*/
+#smith .image{
+                    width: 80%;
+                    margin: 10px;
+                    height: 400px;
+                    text-align: center;
+                }
+
+
+#smith .content{
+    width: 100%;
+}
+/*------------------marketing---------------*/
+
+#marketing .card{
+    width: 100%;
+    margin: 20px;
+}
+#marketing .row .card a{
+    
+margin-left: 400px;
+}
+
+
+
+
+}
